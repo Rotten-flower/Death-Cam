@@ -1,0 +1,15 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+[[mods]]
+modId="deathcam"
+version="${modVersion}"
+displayName="Death Cam"
+authors="Rotten-flower"
+description='''Follow your killer or stay at the scene for a few seconds before you respawn. Skip at any time. Works alone or alongside Kill Replay.'''
+[[dependencies.deathcam]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.20.2)"
+ordering="NONE"
+side="BOTH"

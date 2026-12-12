@@ -1,0 +1,21 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="deathcam"
+version="${modVersion}"
+displayName="Death Cam"
+authors="Rotten-flower"
+description="Follow your killer after death"
+[[mixins]]
+config="deathcam.neoforge.mixins.json"
+[[dependencies.deathcam]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.0,21.2)"
+side="BOTH"
+[[dependencies.deathcam]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.21.2)"
+side="BOTH"

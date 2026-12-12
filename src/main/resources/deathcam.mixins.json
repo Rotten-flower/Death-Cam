@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.flower.deathcam.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "deathcam.refmap.json",
+  "client": ["CameraMixin", "RendererMixin", "SceneMixin", "HandAccess", "SoundMix", "DarknessMixin", "FogMixin"],
+  "injectors": {"defaultRequire": 1}
+}

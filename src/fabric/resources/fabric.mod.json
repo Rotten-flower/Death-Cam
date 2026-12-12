@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "deathcam",
+  "version": "${modVersion}",
+  "name": "Death Cam",
+  "description": "Follow your killer after death",
+  "authors": [
+    "Rotten-flower"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.flower.deathcam.DeathCam"
+    ],
+    "client": [
+      "dev.flower.deathcam.client.ClientEvents"
+    ],
+    "deathcam:follow": [
+      "dev.flower.deathcam.DeathCam::follow"
+    ]
+  },
+  "mixins": [
+    "deathcam.fabric.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "fabric-api": "*",
+    "minecraft": "1.20.1",
+    "java": ">=17"
+  }
+}
